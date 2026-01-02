@@ -1,0 +1,11 @@
+# Set CPU to 240 MHz for correct timing
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ=240
+
+# Disable ALL watchdogs to stop error messages
+CONFIG_ESP_INT_WDT=n
+CONFIG_ESP_TASK_WDT_EN=n
+CONFIG_ESP_TASK_WDT_INIT=n
+
+# Disable brownout detector
+CONFIG_ESP_BROWNOUT_DET=n
